@@ -49,14 +49,5 @@ Projeto Mudando Vidas/
 ├── index.html          # Página principal
 ├── script.js           # Script principal do site
 ├── style.css           # Estilos personalizados
-└── README.md           # Você está aqui!
+└── README.md           
 ```
-5. **Atualize as credenciais** no `script.js` e `admin/admin.js` com a URL e a chave pública do seu projeto Supabase.
-
-## 🌟 Equipe
-
-Projeto desenvolvido para a ONG **Projeto Mudando Vidas**.
-
-## 📝 Licença
-
-Este projeto é de código aberto.
